@@ -1,0 +1,74 @@
+@media screen and (max-width: 767px) {
+  nav.navigation {
+    padding: 0;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    height: 80px;
+  }
+  nav.navigation section.nav {
+    padding: 10px;
+  }
+  nav.navigation section.nav:active, nav.navigation section.nav.active-nav {
+    border-top: 8px solid #FFF;
+  }
+  nav.navigation section.nav:active .nav-link, nav.navigation section.nav.active-nav .nav-link {
+    margin-top: -8px;
+  }
+  nav.navigation section.nav .nav-link {
+    padding: 20px;
+    width: 100px;
+    text-align: center;
+  }
+  nav.navigation section.nav #nav-all {
+    padding-right: 0;
+  }
+}
+@media screen and (min-width: 768px) {
+  nav.navigation {
+    padding: 0;
+  }
+  nav.navigation #nav-link-home:hover, nav.navigation #nav-link-all:hover {
+    border-bottom: 8px solid #FFF;
+    cursor: pointer;
+  }
+  nav.navigation #nav-link-home:hover .nav-link, nav.navigation #nav-link-all:hover .nav-link {
+    margin-bottom: -8px;
+  }
+  nav.navigation section.nav {
+    padding: 12px 10px 12px 10px;
+  }
+  nav.navigation section.nav:active, nav.navigation section.nav.active-nav {
+    border-top: 8px solid #FFF;
+  }
+  nav.navigation section.nav:active .nav-link, nav.navigation section.nav.active-nav .nav-link {
+    margin-top: 0px;
+  }
+  nav.navigation section.nav#nav-email:hover {
+    border-bottom: 8px solid #FFF;
+    cursor: pointer;
+  }
+  nav.navigation section.nav#nav-email:hover .nav-link {
+    margin-bottom: -8px;
+  }
+  nav.navigation section.nav .nav-link {
+    padding: 20px;
+    margin-top: 8px;
+    margin-bottom: 8px;
+    width: 120px;
+    text-align: center;
+  }
+}
+@media screen and (min-width: 768px) and (max-width: 810px) {
+  nav.navigation section.nav .nav-link {
+    width: 100px;
+  }
+}
+@media screen and (min-width: 768px) {
+  nav.navigation section.nav #nav-all {
+    padding-right: 0;
+  }
+}

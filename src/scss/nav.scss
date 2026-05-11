@@ -1,0 +1,87 @@
+nav.navigation {
+    @media screen and (max-width:767px) {
+        padding:0;
+        display:flex;
+        flex-direction:row;
+        justify-content:space-around;
+        position:fixed;
+        bottom:0;
+        width:100%;
+        height:80px;
+        section.nav {
+            padding:10px;
+            &:active,
+            &.active-nav {
+                border-top:8px solid #FFF;
+                .nav-link { 
+                    margin-top:-8px;
+                }
+            }
+            // &:hover  {
+            //     border-bottom:8px solid #FFF;
+            //     cursor:pointer;
+            //     .nav-link { 
+            //         margin-bottom:-8px;
+            //     }
+            // }
+            .nav-link {
+                padding:20px;
+                width:100px;
+                text-align:center;
+            }
+            #nav-all {
+                padding-right:0;
+            }
+        }
+        // #nav-email:hover {
+        //     border-bottom:8px solid #FFF !important;
+        //     cursor:pointer;
+        //     .nav-link { 
+        //         margin-bottom:-8px;
+        //     }
+        // }
+    }
+   
+    @media screen and (min-width:768px) {
+        padding:0;
+        #nav-link-home, #nav-link-all {
+            &:hover {
+                border-bottom:8px solid #FFF;
+                cursor:pointer;
+                .nav-link { 
+                    margin-bottom:-8px;
+                }
+            }
+        }
+        section.nav {
+            padding:12px 10px 12px 10px;
+            &:active,
+            &.active-nav {
+                border-top:8px solid #FFF;
+                .nav-link { 
+                    margin-top:0px;
+                }
+            }
+            &#nav-email:hover {
+                border-bottom:8px solid #FFF;
+                cursor:pointer;
+                .nav-link { 
+                    margin-bottom:-8px;
+                }
+            }
+            .nav-link {
+                padding:20px;
+                margin-top:8px;
+                margin-bottom:8px;
+                width:120px;
+                text-align:center;
+                @media screen and (max-width:810px) {
+                    width:100px;
+                }
+            }
+            #nav-all {
+                padding-right:0;
+            }
+        }
+    }
+}
